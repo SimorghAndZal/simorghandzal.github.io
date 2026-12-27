@@ -1224,7 +1224,8 @@
     canvas.className = STRINGS.canvasClass;
     canvas.setAttribute('role', 'img');
     canvas.setAttribute('aria-label', STRINGS.canvasAriaLabel);
-    const ctx = canvas.getContext('2d', { alpha: false });
+    const isFirefox = navigator.userAgent.includes('Firefox');
+    const ctx = canvas.getContext('2d', isFirefox ? { willReadFrequently: true } : { alpha: false });
 
     if (!ctx) {
       return;
@@ -3084,7 +3085,8 @@
      */
     function drawHud() {
       const centerX = worldW * 0.5;
-      const centerY = playTop + (PLAY_HEIGHT - GROUND_HEIGHT) * 0.46;
+      const tallRatio = easeOutCubic(worldH / worldW - 1);
+      const centerY = playTop * 0.5 + (PLAY_HEIGHT - GROUND_HEIGHT) * (0.46 - tallRatio * 0.12);
 
       if (gameState === 'ready') {
         if (isInfoOpen) {
