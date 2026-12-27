@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Simorgh &amp; Zal</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <meta name="description" content="Soar through the snowy peaks of the Alborz mountains.">
+  <meta name="theme-color" content="#09132d">
+  <meta property="og:title" content="Simorgh &amp; Zal">
+  <meta property="og:description" content="Soar through the snowy peaks of the Alborz mountains.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://simorghandzal.github.io/">
+  <meta property="og:image" content="https://simorghandzal.github.io/assets/preview.jpg">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="720">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Simorgh &amp; Zal">
+  <meta name="twitter:description" content="Soar through the snowy peaks of the Alborz mountains.">
+  <meta name="twitter:image" content="https://simorghandzal.github.io/assets/preview.jpg">
+  <style>
+    html,
+    body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      background: #09132d;
+      overflow: hidden;
+    }
+
+    body > .simorgh-stage {
+      width: 100vw;
+      height: 100vh;
+      height: 100dvh;
+      min-height: 0;
+      aspect-ratio: auto;
+      margin: 0;
+      border: 0;
+      border-radius: 0;
+      box-shadow: none;
+    }
+
+    .noscript-msg {
+      display: grid;
+      place-items: center;
+      height: 100%;
+      padding: 1.5rem;
+      color: #eef6ff;
+      font: sans-serif;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div data-simorgh-game></div>
+  <noscript>
+    <div class="noscript-msg">Simorgh &amp; Zal requires JavaScript to run.</div>
+  </noscript>
+  <script src="./simorgh.js" defer></script>
+</body>
+</html>

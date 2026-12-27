@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <style>
+    .simorgh-icon { color: #555555; }
+
+    @media (prefers-color-scheme: light) {
+      .simorgh-icon { color: #09132d; }
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .simorgh-icon { color: #eef6ff; }
+    }
+  </style>
+  <defs>
+    <mask id="simorgh-eye">
+      <rect width="64" height="64" fill="#ffffff" />
+      <circle cx="44.78" cy="28.17" r="3.95" fill="#000000" />
+    </mask>
+  </defs>
+  <g class="simorgh-icon" fill="currentColor" mask="url(#simorgh-eye)">
+    <path d="M12.2 57.06 Q34.41 49.65 41.82 29.9 Q27.01 22.5 17.13 42.24 Z" />
+    <path d="M31.95 24.96 Q19.6 5.22 2.32 10.15 M34.41 27.43 Q24.54 12.62 9.73 17.56" fill="none" stroke="currentColor" stroke-width="4.44" stroke-linecap="round" />
+    <circle cx="40.59" cy="29.9" r="12.84" />
+    <path d="M50.46 26.2 Q67.74 29.9 62.8 38.54 Q55.4 35.33 49.23 36.07 Z" />
+  </g>
+</svg>
