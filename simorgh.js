@@ -58,7 +58,7 @@
   const MENU_EXIT_SEC = 0.36;
   const PLAY_HUD_ENTER_SEC = 0.34;
   const PROMPT_MIN_SCALE = 0.8;
-  const IDLE_RETURN_DELAY_SEC = 10;
+  const IDLE_RETURN_DELAY_SEC = 5;
   const BLUR_HALF_SEC = 0.55;
   const MAX_TRANSITION_BLUR_PX = 14;
   const TOUCH_MOUSE_GUARD_MS = 400;
